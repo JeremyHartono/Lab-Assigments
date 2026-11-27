@@ -1,0 +1,13 @@
+{
+    "mode": "TASK3",
+    "grid_file": "grids/grid2.txt",
+    "start_pos": [
+        2,
+        4
+    ],
+    "moves": [
+        "N",
+        "S",
+        "N"
+    ]
+}

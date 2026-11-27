@@ -1,0 +1,7 @@
+{
+    "expected_hp_condition": "RED",
+    "expected_multiplier": 2.0,
+    "expected_final_damage": 0.0,
+    "expected_message": "MISSED",
+    "expected_is_critical": false
+}

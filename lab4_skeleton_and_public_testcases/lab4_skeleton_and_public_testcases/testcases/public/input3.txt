@@ -1,0 +1,5 @@
+{
+    "mode": "TASK2",
+    "attacking_type": "FIRE",
+    "defending_type": "WATER"
+}

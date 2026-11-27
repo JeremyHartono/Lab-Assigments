@@ -1,0 +1,9 @@
+{
+  "mode": "TASK3",
+  "cases": [
+    {
+      "array": [[10.0], [20.0]],
+      "target_shape": [2, 3]
+    }
+  ]
+}

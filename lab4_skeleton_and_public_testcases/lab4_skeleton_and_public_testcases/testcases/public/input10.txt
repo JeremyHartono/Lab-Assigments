@@ -1,0 +1,11 @@
+{
+    "mode": "ALL",
+    "hp": 10,
+    "max_hp": 250,
+    "attacking_type": "WATER",
+    "defending_type": "FIRE",
+    "base_damage": 25.0,
+    "random_value": 0.98,
+    "accuracy": 0.9,
+    "critical_rate": 0.05
+}

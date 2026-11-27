@@ -1,0 +1,11 @@
+{
+    "mode": "ALL",
+    "hp": 290,
+    "max_hp": 295,
+    "attacking_type": "FIRE",
+    "defending_type": "FIRE",
+    "base_damage": 55.0,
+    "random_value": 0.02,
+    "accuracy": 0.85,
+    "critical_rate": 0.1
+}

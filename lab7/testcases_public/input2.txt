@@ -1,0 +1,9 @@
+{
+    "mode": "TASK1",
+    "grid_file": "grids/grid1.txt",
+    "current_pos": [
+        2,
+        1
+    ],
+    "direction": "S"
+}

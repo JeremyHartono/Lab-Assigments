@@ -1,0 +1,8 @@
+{
+    "expected_report": [
+        "=== MICKEY'S MUSIC ADVENTURE REPORT ===",
+        "Final Position: [3, 0]",
+        "Music Sheets Collected: 0",
+        "Status: Mickey stepped into a puddle at step 1!"
+    ]
+}

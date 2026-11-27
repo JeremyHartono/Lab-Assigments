@@ -1,0 +1,7 @@
+{
+    "expected_hp_condition": "GREEN",
+    "expected_multiplier": 0.5,
+    "expected_final_damage": 41.25,
+    "expected_message": "NOT VERY EFFECTIVE ATTACK",
+    "expected_is_critical": true
+}

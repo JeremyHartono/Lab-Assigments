@@ -1,0 +1,8 @@
+{
+    "mode": "TASK3",
+    "base_damage": 50.0,
+    "random_value": 0.5,
+    "accuracy": 0.9,
+    "critical_rate": 0.1,
+    "damage_multiple": 0.0
+}

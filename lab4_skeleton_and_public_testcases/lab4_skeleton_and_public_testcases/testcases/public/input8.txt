@@ -1,0 +1,11 @@
+{
+    "mode": "ALL",
+    "hp": 25,
+    "max_hp": 50,
+    "attacking_type": "NORMAL",
+    "defending_type": "GHOST",
+    "base_damage": 40.0,
+    "random_value": 0.55,
+    "accuracy": 0.9,
+    "critical_rate": 0.15
+}

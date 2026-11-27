@@ -1,0 +1,3 @@
+{
+    "expected_hp_condition": "GREEN"
+}

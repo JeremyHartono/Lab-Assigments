@@ -1,0 +1,18 @@
+Chiikawa character-themed local teaching draft
+Downloaded: 2026-10-11
+
+Official source site: https://www.anime-chiikawa.jp/
+Character reference: https://www.anime-chiikawa.jp/chara.html
+
+chiikawa.png
+https://www.anime-chiikawa.jp/images/loading/chiikawa.png
+
+hachiware.png
+https://www.anime-chiikawa.jp/images/loading/hachiware.png
+
+Files are unmodified source PNGs, displayed at different sizes using CSS.
+Chiikawa and its characters belong to their respective rights holders.
+Source attribution is not permission or a license to republish.
+The teaching team must review suitability and rights before public release.
+This activity is not endorsed by or affiliated with the character owners.
+No materials were uploaded or published as part of this local preparation.
